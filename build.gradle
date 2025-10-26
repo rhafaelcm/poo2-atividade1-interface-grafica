@@ -1,0 +1,19 @@
+apply plugin: 'java'
+apply plugin: 'application'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Swing está incluído no JDK, não precisa de dependências externas
+}
+
+mainClassName = 'InterfaceGrafica'
+
+sourceCompatibility = '1.11'
+targetCompatibility = '1.11'
+
+compileJava {
+    options.encoding = 'UTF-8'
+}
